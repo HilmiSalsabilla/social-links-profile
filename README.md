@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: 
-- Live Site URL: 
+- Solution URL: https://www.frontendmentor.io/solutions/social-links-profile--_WGFN62L6
+- Live Site URL: https://hilmisalsabilla.github.io/social-links-profile/
 
 ## My process
 
