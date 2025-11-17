@@ -1,0 +1,123 @@
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --gray-700: hsl(0, 0%, 20%);
+    --gray-800: hsl(0, 0%, 12%);
+    --gray-900: hsl(0, 0%, 8%);
+
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+    --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+*, 
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--white);
+    background: var(--gray-900);
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+}
+
+.site-main {
+    width: 100%;
+}
+
+.card {
+    background: var(--gray-800);
+    max-width: 24rem;
+    width: min(100%, 24rem);
+    border-radius: var(--radius-lg);
+    padding: 2rem 1.75rem;
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    margin-inline: auto;
+}
+
+.avatar img {
+    display: block;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    margin-inline: auto;
+}
+
+.name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-top: 1.125rem;
+}
+
+.location {
+    color: var(--green);
+    font-weight: 600;
+    margin-top: 0.4rem;
+}
+
+.tagline {
+    color: rgba(255, 255, 255, 0.8);
+    margin: 1.125rem auto 1.25rem;
+}
+
+.links {
+    list-style: none;
+    display: grid;
+    gap: 1.25rem;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    text-align: center;
+    background: var(--gray-700);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    transition: background-color 160ms ease, color 160ms ease, transform 80ms ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: var(--green);
+    color: var(--gray-900);
+}
+
+.btn:active {
+    transform: translateY(0.0625rem);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 2px;
+}
+
+.attribution {
+    margin-top: 1rem;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.75rem;
+}
+
+.attribution a {
+    text-decoration: none;
+    color: var(--green);
+}
